@@ -1,0 +1,53 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD System</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="w-75 mx-auto py-3">
+        <h3 class="fw-bolder my-2">Product Management System</h3>
+
+        <label for="productNameInput">Product Name :</label>
+        <input type="text" class="form-control mb-3" id="productNameInput">
+
+        <label for="productPriceInput">Product Price :</label>
+        <input type="number" class="form-control mb-3" id="productPriceInput">
+
+        <label for="productCategoryInput">Product Category :</label>
+        <input type="text" class="form-control mb-3" id="productCategoryInput">
+
+        <label for="productDescInput">Product Description :</label>
+        <textarea class="form-control mb-3" id="productDescInput"></textarea>
+
+        <button onclick="addProduct();" class="btn btn-info" id="maiButton">Add Product</button>
+    </div>
+
+    <div class="w-75 m-auto p-5">
+        <input onkeyup="searchProduct(this.value)" class="form-control my-2" placeholder="Search" id="searchInput">
+    </div>
+
+    <table class="table w-75 m-auto">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Product Name</th>
+                <th>Product Price</th>
+                <th>Product Category</th>
+                <th>Product Description</th>
+                <th>Update</th>
+                <th>Delete</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>  
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
